@@ -21,6 +21,6 @@ Here, I have created a simple digital clock  program (real time) in python
 ## Output 
 
 Once you finish running the code, you can find output similar to this
-![Alt text](outputs/digital_clock.png)   
+![Alt text](Digital_Clock.png)   
 
 This code is one of my projects from the youtube tutorial I have been following to learn python.
